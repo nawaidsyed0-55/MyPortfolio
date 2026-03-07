@@ -1,0 +1,238 @@
+.projects {
+    background: var(--clr-bg);
+}
+
+/* Header */
+.header {
+    margin-bottom: 3rem;
+}
+
+/* List */
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Card */
+.card {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    background: var(--clr-bg-card);
+    border: 1px solid;
+    border-radius: var(--radius-xl);
+    transition: var(--transition-base);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: var(--gradient-primary);
+    opacity: 0;
+    transition: var(--transition-base);
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card-hover);
+    background: var(--clr-bg-card-hover);
+}
+
+/* Number */
+.cardNumber {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 800;
+    width: 56px;
+    height: 56px;
+    min-width: 56px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    align-self: flex-start;
+}
+
+/* Card Body */
+.cardBody {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cardHead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.cardTitle {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--clr-text-primary);
+    font-family: var(--font-display);
+    line-height: 1.3;
+}
+
+.roleTag {
+    padding: 0.3rem 0.85rem;
+    border: 1px solid;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.cardDesc {
+    font-size: 0.9rem;
+    color: var(--clr-text-secondary);
+    line-height: 1.75;
+}
+
+/* Tech Row */
+.techRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.tech {
+    padding: 0.28rem 0.72rem;
+    border: 1px solid;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+/* Details */
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    margin-top: 0.25rem;
+}
+
+.detailsTitle {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--clr-text-muted);
+    margin-bottom: 0.75rem;
+}
+
+/* Achievements */
+.achievementList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.achievementItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    font-size: 0.85rem;
+    color: var(--clr-text-secondary);
+    line-height: 1.4;
+}
+
+.achieveDot {
+    display: block;
+    width: 6px;
+    height: 6px;
+    min-width: 6px;
+    border-radius: 50%;
+    margin-top: 0.4em;
+}
+
+/* Outcome */
+.outcome {
+    padding: 1.1rem;
+    border: 1px solid;
+    border-radius: var(--radius-md);
+}
+
+.outcomeText {
+    font-size: 0.875rem;
+    color: var(--clr-text-secondary);
+    line-height: 1.6;
+}
+
+/* Coming Soon */
+.comingSoon {
+    border: 1px dashed var(--clr-border);
+    border-radius: var(--radius-xl);
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.comingSoonInner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.comingSoonIcon {
+    width: 56px;
+    height: 56px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--clr-text-muted);
+}
+
+.comingSoonTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--clr-text-secondary);
+}
+
+.comingSoonText {
+    font-size: 0.875rem;
+    color: var(--clr-text-muted);
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    .cardHead {
+        flex-direction: column;
+    }
+}

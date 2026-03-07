@@ -1,0 +1,243 @@
+.about {
+    background: var(--clr-bg);
+    position: relative;
+}
+
+.about::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--clr-border), transparent);
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+/* Left */
+.left {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.title {
+    margin-bottom: 0;
+}
+
+.bio {
+    font-size: 0.975rem;
+    color: var(--clr-text-secondary);
+    line-height: 1.8;
+}
+
+.bio strong {
+    color: var(--clr-text-primary);
+    font-weight: 600;
+}
+
+/* Skill Bars */
+.skillBars {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.skillTitle {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--clr-text-muted);
+    margin-bottom: 0.25rem;
+}
+
+.skillBar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.skillBarMeta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--clr-text-secondary);
+}
+
+.skillPct {
+    color: var(--clr-accent-primary);
+    font-weight: 600;
+}
+
+.barTrack {
+    height: 4px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.barFill {
+    height: 100%;
+    width: var(--pct);
+    background: var(--gradient-primary);
+    border-radius: 2px;
+    animation: growBar 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    transform-origin: left;
+}
+
+@keyframes growBar {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: var(--pct);
+    }
+}
+
+/* Right */
+.right {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Profile Card */
+.profileCard {
+    display: flex;
+    gap: 1.25rem;
+    align-items: center;
+    padding: 1.75rem;
+    background: var(--gradient-card);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-lg);
+}
+
+.avatar {
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(99, 179, 237, 0.3);
+}
+
+.avatarText {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 0.02em;
+}
+
+.profileInfo {
+    flex: 1;
+}
+
+.profileName {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--clr-text-primary);
+    margin-bottom: 0.2rem;
+}
+
+.profileTitle {
+    font-size: 0.8rem;
+    color: var(--clr-accent-primary);
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+}
+
+.profileMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.profileMeta span {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.78rem;
+    color: var(--clr-text-muted);
+}
+
+.profileMeta svg {
+    flex-shrink: 0;
+    color: var(--clr-accent-primary);
+}
+
+/* Highlights */
+.highlights {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.highlight {
+    display: flex;
+    gap: 0.85rem;
+    padding: 1.1rem;
+    align-items: flex-start;
+}
+
+.highlightIcon {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    background: rgba(99, 179, 237, 0.1);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--clr-accent-primary);
+}
+
+.highlightLabel {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--clr-text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.highlightDesc {
+    font-size: 0.76rem;
+    color: var(--clr-text-muted);
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .profileCard {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profileMeta {
+        align-items: center;
+    }
+}

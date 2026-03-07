@@ -1,0 +1,153 @@
+.footer {
+    background: var(--clr-bg-2);
+    position: relative;
+}
+
+.divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--clr-border), transparent);
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+/* Brand */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.logoMark {
+    width: 40px;
+    height: 40px;
+    background: var(--gradient-primary);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 0.02em;
+    flex-shrink: 0;
+}
+
+.name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--clr-text-primary);
+    font-family: var(--font-display);
+}
+
+.title {
+    font-size: 0.75rem;
+    color: var(--clr-text-muted);
+    margin-top: 0.1rem;
+}
+
+/* Nav */
+.nav {
+    display: flex;
+    gap: 0.15rem;
+    flex-wrap: wrap;
+}
+
+.navLink {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--clr-text-muted);
+    border-radius: var(--radius-sm);
+    transition: var(--transition-base);
+}
+
+.navLink:hover {
+    color: var(--clr-text-primary);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Socials */
+.socials {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.socialLink {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--clr-text-muted);
+    transition: var(--transition-base);
+}
+
+.socialLink:hover {
+    color: var(--clr-accent-primary);
+    border-color: var(--clr-accent-primary);
+    background: rgba(99, 179, 237, 0.08);
+}
+
+/* Bottom */
+.bottom {
+    border-top: 1px solid var(--clr-border);
+}
+
+.bottomInner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.copy {
+    font-size: 0.78rem;
+    color: var(--clr-text-muted);
+}
+
+.scrollTop {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: none;
+    border: none;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--clr-text-muted);
+    cursor: pointer;
+    transition: var(--transition-base);
+    padding: 0.3rem 0.6rem;
+    border-radius: var(--radius-sm);
+}
+
+.scrollTop:hover {
+    color: var(--clr-accent-primary);
+    background: rgba(99, 179, 237, 0.08);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .nav {
+        display: none;
+    }
+}
